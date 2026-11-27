@@ -1,0 +1,25 @@
+{
+  "name": "Noe Med Strøm AS",
+  "short_name": "Noe Med",
+  "description": "Noe Med Strøm AS er elektriker i Kristiansand. Vi tar jobber som har med strøm å gjøre: belysning, installasjon og dørtelefoner.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d9822b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

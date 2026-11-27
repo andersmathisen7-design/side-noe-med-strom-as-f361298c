@@ -1,0 +1,15 @@
+# Noe Med Strøm AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Hamresanden
+- E-post: post@noemedstrom.no
+- Telefon: 479 48 186
+
+## Tjenester
+
+- Belysning: Lys inne og ute, fra innfelte LED-spotter til lysstyring som regulerer seg selv.
+- Elinstallasjon: Installasjonsjobber og dørtelefoner, og det meste annet som har med strøm å gjøre.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
